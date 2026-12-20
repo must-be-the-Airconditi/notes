@@ -1,4 +1,4 @@
-//its getting harder..... however i only have weekend time to use computer(iMac12,1 (1.0)) cuz im boarder lol
+//its getting harder..... however i only have weekend time to use computer(iMac12,1 (1.0)) cuz im boarder lol 
 function max3(a, b, c) {
   let max = a;          // 假设 a 是最大的
   if (b > max) max = b; // 如果 b 比目前的老大还大，老大换成 b
@@ -20,4 +20,22 @@ function repeat(text, n) {
 console.log(repeat("lol", 100))
 console.log(repeat("this will repeat 114 times", 114))
 console.log(repeat("no String.prototype.repeat", 100))
+
+//third function writing in 2026/12/20
+function isAdult(age) {
+  if (age >= 18) { //if age >= 18, pass
+  return true;
+  } else {
+  return false;
+  }
+ }
+function canVote(age, hasCard) {
+  return isAdult(age) && hasCard;
+}
+function celsiusToFahrenheit(c) {
+  return c * 1.8 + 32;
+}
+console.log(celsiusToFahrenheit(0))
+console.log(celsiusToFahrenheit(100))
+ 
 
