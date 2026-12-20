@@ -16,12 +16,12 @@ const nums = [12, 5, 8, 130, 44];
 const total = nums.reduce((acc, n) => acc + n, 0);
 
 // 最大值
-const max = nums.reduce((acc, n) => Math.max(acc, n));
+const max = nums.reduce((acc, n) => Math.max(acc, n), -Infinity);
 
 console.log(total);
 console.log(max);
 
 //almost finish!!!
-const names = ["aaaa", "b'", "cc"];
+const names = ["aaaa", "b", "cc"];
 names.sort((a,b) => a.length - b.length);
 console.log(names);
