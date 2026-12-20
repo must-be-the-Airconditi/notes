@@ -5,8 +5,18 @@ const servers = [
 ];
 const hot = servers
   .filter(s => s.online > 100)
-   .map(s => `${s.host}（${s.online} 人）`);
+  .map(s => `${s.host}（${s.online} 人）`);
 const players = ["Alex", "Steve", "Notch"];
 const upper = players.map(p => p.toUpperCase());
 console.log(hot);
 console.log(upper);
+const nums = [12, 5, 8, 130, 44];
+
+// 求和
+const total = nums.reduce((acc, n) => acc + n, 0);
+
+// 最大值
+const max = nums.reduce((acc, n) => Math.max(acc, n));
+
+console.log(total);
+console.log(max);
