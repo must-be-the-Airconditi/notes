@@ -37,5 +37,10 @@ function celsiusToFahrenheit(c) {
 }
 console.log(celsiusToFahrenheit(0))
 console.log(celsiusToFahrenheit(100))
+console.log(isAdult(20));          // true
+console.log(isAdult(15));          // false
+console.log(canVote(20, true));    // true
+console.log(canVote(20, false));   // false
+console.log(canVote(15, true));    // false
  
 
