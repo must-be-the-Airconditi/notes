@@ -20,3 +20,8 @@ const max = nums.reduce((acc, n) => Math.max(acc, n));
 
 console.log(total);
 console.log(max);
+
+//almost finish!!!
+const names = ["aaaa", "b'", "cc"];
+names.sort((a,b) => a.length - b.length);
+console.log(names);
